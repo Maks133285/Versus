@@ -1,0 +1,346 @@
+ html,
+ body,
+ div,
+ span,
+ applet,
+ object,
+ iframe,
+ h1,
+ h2,
+ h3,
+ h4,
+ h5,
+ h6,
+ p,
+ blockquote,
+ pre,
+ a,
+ abbr,
+ acronym,
+ address,
+ big,
+ cite,
+ code,
+ del,
+ dfn,
+ em,
+ img,
+ ins,
+ kbd,
+ q,
+ s,
+ samp,
+ small,
+ strike,
+ strong,
+ sub,
+ sup,
+ tt,
+ var,
+ b,
+ u,
+ i,
+ center,
+ dl,
+ dt,
+ dd,
+ ol,
+ ul,
+ li,
+ fieldset,
+ form,
+ label,
+ legend,
+ table,
+ caption,
+ tbody,
+ tfoot,
+ thead,
+ tr,
+ th,
+ td,
+ article,
+ aside,
+ canvas,
+ details,
+ embed,
+ figure,
+ figcaption,
+ footer,
+ header,
+ hgroup,
+ menu,
+ nav,
+ output,
+ ruby,
+ section,
+ summary,
+ time,
+ mark,
+ audio,
+ video {
+   margin: 0;
+   padding: 0;
+   border: 0;
+   font-size: 100%;
+   font: inherit;
+   vertical-align: baseline;
+ }
+
+ article,
+ aside,
+ details,
+ figcaption,
+ figure,
+ footer,
+ header,
+ hgroup,
+ menu,
+ nav,
+ section {
+   display: block;
+ }
+
+ body {
+   line-height: 1;
+   font-family: "Lato", sans-serif;
+   font-weight: 400;
+   font-style: normal;
+   /* font-family: "Open Sans", sans-serif; */
+ }
+
+ ol,
+ ul {
+   list-style: none;
+ }
+
+ blockquote,
+ q {
+   quotes: none;
+ }
+
+ blockquote:before,
+ blockquote:after,
+ q:before,
+ q:after {
+   content: '';
+   content: none;
+ }
+
+ table {
+   border-collapse: collapse;
+   border-spacing: 0;
+ }
+
+ a {
+   text-decoration: none;
+   color: inherit;
+ }
+
+ img {
+   max-width: 100%;
+ }
+
+ * {
+   box-sizing: border-box;
+ }
+
+
+ /* STYLE OF HEADER */
+
+
+ .header {
+   position: absolute;
+   width: 100%;
+   top: 28px;
+ }
+
+ .header .container {
+   max-width: 940px;
+   margin: 0 auto;
+   display: flex;
+   justify-content: space-between;
+   padding: 15px;
+ }
+
+ ul {
+   display: flex;
+   gap: 40px;
+   font-size: 11px;
+   line-height: 17px;
+   letter-spacing: 1px;
+   color: #999999;
+   text-transform: uppercase;
+ }
+
+ li:hover {
+   color: #00D6B4
+ }
+
+
+ /* STYLE OF BANNER */
+
+ .banner {
+   background-image: url(images/image\ jpg.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+ }
+
+ .banner .container {
+   max-width: 940px;
+   margin: 0 auto;
+   text-align: center;
+   padding-bottom: 140px;
+   padding-top: 228px;
+ }
+
+ h1 {
+   font-size: 48px;
+   line-height: 53px;
+   color: #ffffff;
+   max-width: 465px;
+   margin: 0 auto;
+   margin-bottom: 29px;
+ }
+
+ .banner a {
+   display: inline-block;
+   font-size: 13px;
+   line-height: 19px;
+   color: #00D6B4;
+   text-transform: uppercase;
+   border: 1px solid #00D6B4;
+   border-radius: 3px;
+   padding: 10px 26px 10px 26px;
+ }
+
+ .banner a:hover {
+   color: #05aa8f;
+   border-color: #05aa8f;
+ }
+
+ .latest-work {
+   background-color: #222222;
+ }
+
+ .latest-work .container {
+   max-width: 940px;
+   margin: 0 auto;
+   padding-top: 49px;
+   padding-bottom: 101px;
+ }
+
+ h2 {
+   font-size: 25px;
+   line-height: 30px;
+   color: #ffffff;
+   text-align: center;
+   margin-bottom: 33px;
+ }
+
+ .image-box {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 20px;
+ }
+
+
+ .image-box img {
+   border-radius: 5px;
+   width: calc(100% / 3 - 40px / 3);
+ }
+
+ /* STYLES OF FOOTER */
+ .footer {
+   background-color: #222222;
+ }
+
+ .footer .container {
+   max-width: 940px;
+   margin: 0 auto;
+   text-align: center;
+   padding-top: 35px;
+   padding-bottom: 37px;
+ }
+
+ .footer a {
+   font-size: 18px;
+   line-height: 22px;
+   color: #C2C2C2;
+   margin-bottom: 10px;
+ }
+
+ .footer p {
+   font-family: "Open Sans", sans-serif;
+   font-size: 12px;
+   line-height: 18px;
+   color: #999999;
+ }
+
+
+ /*Media Запити*/
+
+ @media (max-width: 1000px) {
+   .latest-work .container {
+     padding-left: 15px;
+     padding-right: 15px;
+   }
+ }
+
+ @media (max-width: 550px) {
+   h1 {
+     font-size: 40px;
+     line-height: 44px;
+     margin-bottom: 23px;
+   }
+
+   .banner .container {
+     padding-left: 15px;
+     padding-right: 15px;
+   }
+
+   .banner a {
+     font-size: 12px;
+     padding: 8px 20px 8px 20px;
+   }
+
+
+   h2 {
+     font-size: 22px;
+     line-height: 25px;
+   }
+
+   .image-box {
+     gap: 10px;
+   }
+
+   .image-box img {
+     width: calc(100% / 3 - 20px / 3);
+   }
+
+   .latest-work .container {
+     padding-top: 25px;
+     padding-bottom: 65px;
+   }
+ }
+
+ @media (max-width: 450px) {
+   ul {
+     gap: 12px;
+     font-size: 10px;
+   }
+
+   .banner .container {
+     padding-bottom: 100px;
+     padding-top: 200px;
+   }
+
+   .image-box img {
+     width: 100%;
+   }
+
+   .footer .container {
+     padding-top: 20px;
+     padding-bottom: 30px;
+   }
+ }
